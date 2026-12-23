@@ -1188,6 +1188,9 @@
             document.getElementById('projectDescription').innerText = desc;
             document.getElementById('projectYear').innerText = year;
             currentProjectImages = images.length ? images : ['assets/logo-design.jpg'];
+            if (title === 'Social Media Design') {
+                currentProjectImages = [...currentProjectImages, ...Array.from({ length: 10 }, (_, i) => `assets/social${i + 41}.jpeg`)];
+            }
             currentProjectSlide = 0;
             showProjectSlide(0);
 
